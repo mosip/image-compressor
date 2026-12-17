@@ -20,7 +20,6 @@ on:
       - 'master'
       - '1.*'
       - 'release-*'
-      - 'issue*'
 
 jobs:
   build-maven-image-compressor:

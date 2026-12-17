@@ -288,7 +288,7 @@ Pinned in `pom.xml` to satisfy known CVEs (also documented in [NOTICE](NOTICE)):
 | `spring-boot-actuator-autoconfigure` | Boot **4.1.1** | CVE-2025-22235 |
 | `c3p0` | **0.14.0** (excluded; pin if reintroduced) | CVE-2026-27830 |
 
-After changing the pom, **Reload All Maven Projects** in the IDE so scanners (e.g. Mend) drop stale **1.3.1** models.
+After updating `pom.xml`, **Reload All Maven Projects** in the IDE so scanners (e.g. Mend) use the latest configured dependency versions.
 
 ---
 

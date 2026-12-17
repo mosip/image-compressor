@@ -26,8 +26,7 @@
 		(extractTemplate only). Decodes ISO/IEC 19794-5:2011 face BIR → JPEG2000,
 		resizes/compresses via OpenCV, re-encodes to ISO 19794-5:2011. Loaded by
 		biosdk-services (biosdk_class / biosdk_bioapi_impl). JDK 21, Spring Boot 4.1.1,
-		no kernel-bom. Depends on kernel-core / kernel-biometrics-api / biometrics-util
-		1.4.1-SNAPSHOT.
+		no kernel-bom. Depends on kernel-core / kernel-biometrics-api / biometrics-util.
 	</description>
 	<url>https://github.com/mosip/image-compressor</url>
 	<properties>
@@ -61,9 +60,9 @@
 
 		<!-- ── MOSIP (external — no kernel-bom) ─────────────────────────────── -->
 		<!-- Install SNAPSHOTs locally or use the Central snapshot repository. -->
-		<kernel.core.version>1.4.1-SNAPSHOT</kernel.core.version>
-		<kernel.biometrics.api.version>1.4.1-SNAPSHOT</kernel.biometrics.api.version>
-		<mosip.biometrics.util.version>1.4.1-SNAPSHOT</mosip.biometrics.util.version>
+		<kernel.core.version>1.4.0-SNAPSHOT</kernel.core.version>
+		<kernel.biometrics.api.version>1.4.0-SNAPSHOT</kernel.biometrics.api.version>
+		<mosip.biometrics.util.version>1.4.0-SNAPSHOT</mosip.biometrics.util.version>
 
 		<!-- ── Third-party (Maven Central) ─────────────────────────────────── -->
 		<!-- Source: https://central.sonatype.com/artifact/com.github.jai-imageio/jai-imageio-jpeg2000 -->
